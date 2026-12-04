@@ -10,12 +10,11 @@ I build the trust layer for AI agents and robots: deterministic gates, signed ev
 
 | Project | What it is |
 |---|---|
-| **[Dirgha](https://github.com/Dirgha-AI/dirgha)** | The agent and gateway — terminal coding agent, desktop, web and control plane. Installs the other three. |
+| **[Dirgha](https://github.com/Dirgha-AI/dirgha)** | The agent and gateway — terminal coding agent, desktop, web and control plane. Installs the other modules. |
 | **[Arniko](https://github.com/Dirgha-AI/arniko)** | AI security scanner: code and IaC, unified report, reachability instead of pattern matching alone. |
 | **[Lokahi](https://github.com/Dirgha-AI/lokahi)** | Deterministic gate: ALLOW / CLAMPED / FORBIDDEN, refuses when it cannot measure, signed offline-verifiable receipts. |
 | **[Abundance](https://github.com/Dirgha-AI/abundance)** | Payments authorisation: spend caps, dual-signed approvals and escrow for autonomous agents. |
-
-Also in the organisation: [Hetu](https://github.com/Dirgha-AI/Hetu) (witness adjudication and verifiable settlement), [ahimsa-ai](https://github.com/Dirgha-AI/ahimsa-ai) and [synthetic-humanism](https://github.com/Dirgha-AI/synthetic-humanism), plus the [writer](https://github.com/Dirgha-AI/writer-studio) and [creator](https://github.com/Dirgha-AI/creator-studio) studios. [All repositories →](https://github.com/Dirgha-AI)
+| **[Hetu](https://github.com/Dirgha-AI/Hetu)** | Deterministic witness adjudication and verifiable settlement: signed execution receipts evaluated against policy, anchored as Merkle epoch heads. |
 
 ## Original projects
 
@@ -30,7 +29,42 @@ Also in the organisation: [Hetu](https://github.com/Dirgha-AI/Hetu) (witness adj
 
 Site projects without a repo: [Quadruped Kinematics Lab](https://salikshah.com/assets/quadruped/index.html), [Actuator Atlas](https://salikshah.com/work/actuator-atlas/index.html) and the [Aamukh atelier case study](https://salikshah.com/work/the-bagh-collection/index.html).
 
-Only original work is listed. Forks and mirrors I keep for experiments are intentionally omitted.
+## Complete public original work
+
+Verified with GitHub's `fork: false` flag. Forks and mirrors kept for experiments are intentionally omitted.
+
+**Dirgha AI organisation** · [all repositories](https://github.com/Dirgha-AI)
+
+| Repository | What it is |
+|---|---|
+| [dirgha](https://github.com/Dirgha-AI/dirgha) | Terminal coding agent. Your keys, your machine, any model. |
+| [arniko](https://github.com/Dirgha-AI/arniko) | AI security scanner. Every tool, one unified report. |
+| [lokahi](https://github.com/Dirgha-AI/lokahi) | Boundary enforcement and disjoint consent for agentic collectives. |
+| [abundance](https://github.com/Dirgha-AI/abundance) | Decentralised compute and labour network with verifiable settlement. |
+| [Hetu](https://github.com/Dirgha-AI/Hetu) | Witness adjudication and verifiable settlement for autonomous agents. |
+| [Rama-I-Dirgha-AI-OS](https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS) | Vision and roadmap for an agentic, sovereign AI operating system. |
+| [writer-studio](https://github.com/Dirgha-AI/writer-studio) | Long-form writing studio — outline, manuscript, voice and agents in one workspace. |
+| [creator-studio](https://github.com/Dirgha-AI/creator-studio) | Creator workspace for production, posting and monetisation. |
+| [synthetic-humanism](https://github.com/Dirgha-AI/synthetic-humanism) | Foundational monographs on intelligence, non-harm and the ahimsa of abundance. |
+| [ahimsa-ai](https://github.com/Dirgha-AI/ahimsa-ai) | Ahimsa Impact Assessment — non-extraction and flourishing evaluation with Lokahi manifests. |
+
+**Personal originals** · [all repositories](https://github.com/salikshah)
+
+| Repository | What it is |
+|---|---|
+| [dex-arm-01](https://github.com/salikshah/dex-arm-01) | Open 7-axis arm with 20-DoF biomimetic hand, MuJoCo WASM and LeRobot ACT. |
+| [wall-painter-robot](https://github.com/salikshah/wall-painter-robot) | Force-controlled wall sanding and finishing robot. |
+| [robot-hand-anatomy](https://github.com/salikshah/robot-hand-anatomy) | Interactive 22-DOF hand figure in pure SVG. |
+| [startup-agent-skills](https://github.com/salikshah/startup-agent-skills) | Strategy, growth and positioning skills for coding agents. |
+| [sancho-voice-clinic](https://github.com/salikshah/sancho-voice-clinic) | Voice-first, offline clinic intake. |
+| [Dirgha-writer-Prototype-v3-Feb-2026](https://github.com/salikshah/Dirgha-writer-Prototype-v3-Feb-2026) | Early writer-studio frontend prototype. |
+| [manufacturing-convergence](https://github.com/salikshah/manufacturing-convergence) | Original engineering repository. |
+
+**Partner originals**
+
+| Repository | What it is |
+|---|---|
+| [openhairstack/scalp-analyzer-web](https://github.com/openhairstack/scalp-analyzer-web) | Browser-only scalp analyzer with on-device inference. |
 
 ## Writing & recognition
 
